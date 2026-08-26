@@ -1,0 +1,6 @@
+# dsh-approval-overlay bundle patch
+# Applied when the package is listed in `dsh.profile.bundles`. One insert row
+# mounts a loader entry so the client-module registry can discover `dsh.client`.
+- insert:
+    - id: approval-overlay
+      name: 'dsh-approval-overlay'

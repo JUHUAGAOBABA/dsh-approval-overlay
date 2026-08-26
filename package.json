@@ -1,0 +1,63 @@
+{
+  "name": "dsh-approval-overlay",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness web client plugin: a cross-conversation, draggable floating pill that surfaces pending permission approvals and jumps to the owning conversation on click.",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/client.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "approval",
+    "permission",
+    "web",
+    "client-plugin"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JUHUAGAOBABA/dsh-approval-overlay.git"
+  },
+  "homepage": "https://github.com/JUHUAGAOBABA/dsh-approval-overlay#readme",
+  "bugs": {
+    "url": "https://github.com/JUHUAGAOBABA/dsh-approval-overlay/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

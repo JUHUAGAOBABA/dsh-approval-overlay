@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# dependencies
+node_modules/
+
+# logs
+*.log
+npm-debug.log*
+
+# test scratch
+.wtest
+zz_*
